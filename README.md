@@ -2,6 +2,8 @@
 
 A simple Asteroids-style arcade game built with Python and Pygame. Fly the ship, shoot asteroids, and survive as long as you can.
 
+![Gameplay screenshot](Assets/gameplay.png)
+
 ## Requirements
 
 - Python 3.13 or newer
